@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Player</title>
+<style>
+ {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;    
+  background: #121212;    
+}
+
+.player {
+  width: 250px;
+  background: #1e1e1e;
+  color: #fff;
+  border-radius: 13px;
+  padding: 20px;
+  text-align: center;
+
+}
+
+.album-cover {
+  width: 100%;
+  height: 300px;
+  background: url('https://girlsschools.org/wp-content/uploads/2022/03/Brave-Girl-300x200.jpg') center/cover no-repeat;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.album-cover:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #1db954;
+}
+
+.song-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.artist {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.button {
+  background: #333;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  font-size: 16px;
+}
+
+.button:hover {
+  background: #555;
+  transform: scale(1.2);
+}
+
+.progress-container {
+  width: 100%;
+  height: 5px;
+  background: #444;
+  border-radius: 5px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.progress {
+  width: 40%;
+  height: 100%;
+  background: #1db954;
+  transition: width 0.3s ease;
+}
+
+.progress-container:hover .progress {
+  width: 60%;
+}
+</style>
+</head>
+<body>
+
+<div class="player">
+  <div class="album-cover"></div>
+  <div class="song-title">Believer</div>
+  <div class="artist">Imagin dragons</div>
+
+  <div class="controls">
+    <button class="button">⏮️</button>
+    <button class="button">▶️</button>
+    <button class="button">⏭️</button>
+  </div>
+<div class="progress-container">
+    <div class="progress"></div>
+  </div>
+ 
+</div>
+
+</body>
+</html>
